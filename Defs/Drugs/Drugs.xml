@@ -303,7 +303,7 @@
 	<RecipeDef>
 		<defName>Make_Krotovukha</defName>
 		<label>brew krotovukha</label>
-		<description>Brew krotovukha from raw meat and hops.</description>
+		<description>Brew krotovukha from a mole corpse and a bottle of alcohol.</description>
 		<jobString>Brewing krotovukha.</jobString>
 		<workAmount>400</workAmount>
 		<workSpeedStat>CookSpeed</workSpeedStat>
@@ -321,11 +321,11 @@
 		<ingredients>
 			<li>
 				<filter>
-					<categories>
-						<li>MeatRaw</li>
-					</categories>
+					<thingDefs>
+						<li>Corpse_HSK_Mole</li>
+					</thingDefs>
 				</filter>
-				<count>15</count>
+				<count>1</count>
 			</li>
 			<li>
 				<filter>
@@ -337,8 +337,10 @@
 			</li>
 		</ingredients>
 		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Corpse_HSK_Mole</li>
+			</thingDefs>
 			<categories>
-				<li>MeatRaw</li>
 				<li>Alcohol_Bottles</li>
 			</categories>
 		</fixedIngredientFilter>
