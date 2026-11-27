@@ -41,5 +41,33 @@
 		</researchPrerequisites>
 	</ThingDef>
 	
+  <ThingDef ParentName="CraterBase">
+    <defName>HSK_MoleBurrow</defName>
+    <label>mole burrow</label>
+    <description>A fresh heap of loose earth with a dark hole in the middle. Moles come out of it to gnaw on crops. Fill it in to stop them.</description>
+    <size>(1, 1)</size>
+    <tickerType>Rare</tickerType>
+    <canOverlapZones>true</canOverlapZones>
+    <graphicData>
+      <texPath>Things/Building/MoleBurrow</texPath>
+	   <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2, 2)</drawSize>
+    </graphicData>
+	 <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <building>
+      <uninstallWork>300</uninstallWork>
+    </building>
+    <statBases>
+      <Beauty>-8</Beauty>
+    </statBases>
+    <comps>
+      <li Class="HSK.Watcher.Content.CompProperties_MoleBurrow">
+        <spawnIntervalMin>12000</spawnIntervalMin>
+        <spawnIntervalMax>24000</spawnIntervalMax>
+        <maxMoles>2</maxMoles>
+        <pawnKind>HSK_Mole</pawnKind>
+      </li>
+    </comps>
+  </ThingDef>
 
 </Defs>

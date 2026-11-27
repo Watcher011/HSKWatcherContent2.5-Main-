@@ -260,4 +260,20 @@
     <letterText>HSK_MaxTacLetterText</letterText>
     <letterDef>ThreatBig</letterDef>
   </IncidentDef>-->
+  
+  <IncidentDef>
+    <defName>HSK_MoleInfestation</defName>
+    <label>mole infestation</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>HSK.Watcher.Content.IncidentWorker_MoleInfestation</workerClass>
+    <baseChance>1.2</baseChance>
+    <earliestDay>8</earliestDay>
+    <minRefireDays>15</minRefireDays>
+    <letterLabel>Mole infestation</letterLabel>
+    <letterText>Heaps of fresh earth have appeared in the middle of your fields. Moles are crawling out of the burrows and have started gnawing on the crops.\n\nFill the burrows in before the harvest is lost.</letterText>
+    <letterDef>NegativeEvent</letterDef>
+  </IncidentDef>
 </Defs>

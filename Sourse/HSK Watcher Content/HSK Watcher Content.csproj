@@ -51,6 +51,7 @@
     <Compile Include="Hediff\ParasiteWatcher.cs" />
     <Compile Include="Hediff\PlantAllergySettings.cs" />
     <Compile Include="Hediff\Visor.cs" />
+    <Compile Include="Incident\IncidentWorker_Mole.cs" />
     <Compile Include="Incident\IncidentWorker_AbominationOverrunCheck.cs" />
     <Compile Include="Incident\IncidentWorker_ArtilleryPreparation.cs" />
     <Compile Include="Incident\IncidentWorker_ExplosiveParasite.cs" />
