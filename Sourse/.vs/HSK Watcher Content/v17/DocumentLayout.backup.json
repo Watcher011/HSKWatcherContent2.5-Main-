@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\hskwatchercontent2.5(main)\\sourse\\hsk watcher content\\compes\\compproperties_caravanspeedbonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|solutionrelative:hsk watcher content\\compes\\compproperties_caravanspeedbonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\hskwatchercontent2.5(main)\\sourse\\hsk watcher content\\incident\\incidentworker_mole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|solutionrelative:hsk watcher content\\incident\\incidentworker_mole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\hskwatchercontent2.5(main)\\sourse\\hsk watcher content\\incident\\incidentworker_tributevisit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\hsk watcher content\\incident\\incidentworker_tributevisit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|solutionrelative:hsk watcher content\\incident\\incidentworker_tributevisit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -27,19 +31,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CompProperties_CaravanSpeedBonus.cs",
+              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\HSK Watcher Content\\Compes\\CompProperties_CaravanSpeedBonus.cs",
+              "RelativeDocumentMoniker": "HSK Watcher Content\\Compes\\CompProperties_CaravanSpeedBonus.cs",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\HSK Watcher Content\\Compes\\CompProperties_CaravanSpeedBonus.cs*",
+              "RelativeToolTip": "HSK Watcher Content\\Compes\\CompProperties_CaravanSpeedBonus.cs*",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAcwMYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T09:29:05.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "IncidentWorker_Mole.cs",
               "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\HSK Watcher Content\\Incident\\IncidentWorker_Mole.cs",
               "RelativeDocumentMoniker": "HSK Watcher Content\\Incident\\IncidentWorker_Mole.cs",
-              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\HSK Watcher Content\\Incident\\IncidentWorker_Mole.cs*",
-              "RelativeToolTip": "HSK Watcher Content\\Incident\\IncidentWorker_Mole.cs*",
-              "ViewState": "AgIAAC0BAAAAAAAAAAAcwFABAAABAAAAAAAAAA==",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\HSK Watcher Content\\Incident\\IncidentWorker_Mole.cs",
+              "RelativeToolTip": "HSK Watcher Content\\Incident\\IncidentWorker_Mole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T20:46:38.126Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "IncidentWorker_TributeVisit.cs",
               "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\HSK Watcher Content\\Incident\\IncidentWorker_TributeVisit.cs",
               "RelativeDocumentMoniker": "HSK Watcher Content\\Incident\\IncidentWorker_TributeVisit.cs",
@@ -47,8 +64,7 @@
               "RelativeToolTip": "HSK Watcher Content\\Incident\\IncidentWorker_TributeVisit.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T11:19:26.239Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-22T11:19:26.239Z"
             }
           ]
         }

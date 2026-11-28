@@ -408,5 +408,37 @@
 	
 	
   
-	
+	 <ThingDef Name="HSK_CaravanSpeedItemBase" ParentName="ResourceBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass>
+    <stackLimit>1</stackLimit>
+    <tickerType>Never</tickerType>
+    <techLevel>Industrial</techLevel>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Mass>0.2</Mass>
+      <MarketValue>150</MarketValue>
+      <Flammability>0.4</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+    </statBases>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- Компас: +15% -->
+  <ThingDef ParentName="HSK_CaravanSpeedItemBase">
+    <defName>HSK_Compass</defName>
+    <label>compass</label>
+    <description>A reliable magnetic compass. A caravan carrying it wastes less time finding its way and travels faster.</description>
+    <graphicData>
+      <texPath>Things/Item/Compass</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="HSK.Watcher.Content.CompProperties_CaravanSpeedBonus">
+        <speedMultiplier>3.15</speedMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
 </Defs>

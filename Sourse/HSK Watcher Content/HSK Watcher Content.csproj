@@ -38,6 +38,7 @@
     <Compile Include="Buildings\ExplosiveExtended.cs" />
     <Compile Include="Compes\BugProofFloor.cs" />
     <Compile Include="Compes\CompProperties_BloodCollector.cs" />
+    <Compile Include="Compes\CompProperties_CaravanSpeedBonus.cs" />
     <Compile Include="Compes\CompProperties_SpawnCorpse.cs" />
     <Compile Include="Compes\ConsoleExtension.cs" />
     <Compile Include="Compes\CustomGasDef.cs" />
