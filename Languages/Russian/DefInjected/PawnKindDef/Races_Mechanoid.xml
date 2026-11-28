@@ -2,12 +2,25 @@
 <LanguageData>
 
   <!-- Centipede - minigun -->
-<Mech_GreatPlankBeast.label>Дикий папуасский танк</Mech_GreatPlankBeast.label>
-<Mech_GreatPlankBeast.labelPlural>Дикие папуасские танки</Mech_GreatPlankBeast.labelPlural>
-<Mech_GreatPlankBeast.lifeStages.0.label>Дикий папуасский танк</Mech_GreatPlankBeast.lifeStages.0.label>
-<Mech_GreatPlankBeast.lifeStages.0.labelPlural>Дикие папуасские танки</Mech_GreatPlankBeast.lifeStages.0.labelPlural>
-<Mech_GreatPlankBeast.lifeStages.1.label>Дикий папуасский танк</Mech_GreatPlankBeast.lifeStages.1.label>
-<Mech_GreatPlankBeast.lifeStages.1.labelPlural>Дикие папуасские танки</Mech_GreatPlankBeast.lifeStages.1.labelPlural>
+
+  <Mech_GreatPlankBeast.label>Дикий папуасский танк</Mech_GreatPlankBeast.label>
+  <Mech_GreatPlankBeast.labelPlural>Дикие папуасские танки</Mech_GreatPlankBeast.labelPlural>
+  <Mech_GreatPlankBeast.lifeStages.0.label>Дикий папуасский танк</Mech_GreatPlankBeast.lifeStages.0.label>
+  <Mech_GreatPlankBeast.lifeStages.0.labelPlural>Дикие папуасские танки</Mech_GreatPlankBeast.lifeStages.0.labelPlural>
+  <Mech_GreatPlankBeast.lifeStages.0.labelMale>male The Great Plank Beast</Mech_GreatPlankBeast.lifeStages.0.labelMale>
+  <Mech_GreatPlankBeast.lifeStages.0.labelMalePlural>male The Great Plank Beasts</Mech_GreatPlankBeast.lifeStages.0.labelMalePlural>
+  <Mech_GreatPlankBeast.lifeStages.0.labelFemale>female The Great Plank Beast</Mech_GreatPlankBeast.lifeStages.0.labelFemale>
+  <Mech_GreatPlankBeast.lifeStages.0.labelFemalePlural>female The Great Plank Beasts</Mech_GreatPlankBeast.lifeStages.0.labelFemalePlural>
+  <Mech_GreatPlankBeast.lifeStages.1.label>Дикий папуасский танк</Mech_GreatPlankBeast.lifeStages.1.label>
+  <Mech_GreatPlankBeast.lifeStages.1.labelPlural>Дикие папуасские танки</Mech_GreatPlankBeast.lifeStages.1.labelPlural>
+  <Mech_GreatPlankBeast.lifeStages.1.labelMale>male The Great Plank Beast</Mech_GreatPlankBeast.lifeStages.1.labelMale>
+  <Mech_GreatPlankBeast.lifeStages.1.labelMalePlural>male The Great Plank Beasts</Mech_GreatPlankBeast.lifeStages.1.labelMalePlural>
+  <Mech_GreatPlankBeast.lifeStages.1.labelFemale>female The Great Plank Beast</Mech_GreatPlankBeast.lifeStages.1.labelFemale>
+  <Mech_GreatPlankBeast.lifeStages.1.labelFemalePlural>female The Great Plank Beasts</Mech_GreatPlankBeast.lifeStages.1.labelFemalePlural>
+  <Mech_GreatPlankBeast.labelMale>male The Great Plank Beast</Mech_GreatPlankBeast.labelMale>
+  <Mech_GreatPlankBeast.labelMalePlural>male The Great Plank Beasts</Mech_GreatPlankBeast.labelMalePlural>
+  <Mech_GreatPlankBeast.labelFemale>female The Great Plank Beast</Mech_GreatPlankBeast.labelFemale>
+  <Mech_GreatPlankBeast.labelFemalePlural>female The Great Plank Beasts</Mech_GreatPlankBeast.labelFemalePlural>
 
 
 </LanguageData>

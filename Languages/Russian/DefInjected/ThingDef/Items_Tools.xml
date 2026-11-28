@@ -30,6 +30,14 @@
   <GrenadeInsecticide.verbs.0.label>бросить аэрозоль от тараканов</GrenadeInsecticide.verbs.0.label>
 
 
+  <!-- Компас: +15% -->
+
+ <HSK_Compass.label>компас</HSK_Compass.label>
+<HSK_Compass.description>«Север — для честных картографов. Настоящие сокровища всё равно лежат не там. Говорят, один капитан с очень сомнительной репутацией не расставался с этим компасом до самого конца. Компас не врал. Просто правда была слишком неудобной».</HSK_Compass.description>
+
+
+
+
   <!--<HealingGasHediff.label>газ «Всё будет хорошо»</HealingGasHediff.label>-->
   <!--<HealingGasHediff.description>Насыщает организм, заставляя плоть зарастать быстрее, чем ты успеваешь жаловаться. Высокие дозы вызывают лёгкое головокружение — но это мелочь по сравнению с отсутствием внутренних органов.</HealingGasHediff.description>-->
   <!--<HealingGasHediff.stages.0.label>едва заметный</HealingGasHediff.stages.0.label>-->

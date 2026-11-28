@@ -1,12 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-<HSK_Mole.label>крот</HSK_Mole.label>
-<HSK_Mole.description>Маленькое, почти слепое роющее животное с бархатистым мехом и широкими копательными когтями. Оно проводит свою жизнь под землёй, охотясь на червей и личинок, и редко показывается на поверхности.</HSK_Mole.description>
-<HSK_Mole.tools.0.label>передние когти</HSK_Mole.tools.0.label>
-<HSK_Mole.tools.1.label>передние когти</HSK_Mole.tools.1.label>
-<HSK_Mole.tools.3.label>голова</HSK_Mole.tools.3.label>
-
+  <HSK_Mole.label>крот</HSK_Mole.label>
+  <HSK_Mole.description>Маленькое, почти слепое роющее животное с бархатистым мехом и широкими копательными когтями. Оно проводит свою жизнь под землёй, охотясь на червей и личинок, и редко показывается на поверхности.</HSK_Mole.description>
+  <HSK_Mole.tools.0.label>передние когти</HSK_Mole.tools.0.label>
+  <HSK_Mole.tools.1.label>передние когти</HSK_Mole.tools.1.label>
+  <HSK_Mole.tools.3.label>голова</HSK_Mole.tools.3.label>
 
 
 </LanguageData>

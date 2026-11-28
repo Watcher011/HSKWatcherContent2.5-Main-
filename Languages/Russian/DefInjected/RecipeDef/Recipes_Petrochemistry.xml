@@ -23,5 +23,9 @@
   <MakeBallisticPlateIII.description>Керамика + кевлар. Лёгкая, злая и дорогая. Держит удар лучше, чем твоя бывшая. Выход: 1.</MakeBallisticPlateIII.description>
   <MakeBallisticPlateIII.jobString>Создаём композит.</MakeBallisticPlateIII.jobString>
 
+<MakeCompass.label>Создать компас</MakeCompass.label>
+<MakeCompass.description>Создать примитивный компас. Производит 1 шт.</MakeCompass.description>
+<MakeCompass.jobString>Изготовление примитивного компаса.</MakeCompass.jobString>
+
 
 </LanguageData>

@@ -437,7 +437,7 @@
     </graphicData>
     <comps>
       <li Class="HSK.Watcher.Content.CompProperties_CaravanSpeedBonus">
-        <speedMultiplier>3.15</speedMultiplier>
+        <speedMultiplier>1.5</speedMultiplier>
       </li>
     </comps>
   </ThingDef>
