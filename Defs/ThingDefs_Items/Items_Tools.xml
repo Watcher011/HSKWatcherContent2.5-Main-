@@ -441,4 +441,21 @@
       </li>
     </comps>
   </ThingDef>
+  
+  <!-- Компас: +15% -->
+  <ThingDef ParentName="HSK_CaravanSpeedItemBase">
+    <defName>HSK_GPS</defName>
+    <label>GPS</label>
+    <description>A portable satellite navigator with a scuffed screen and an antenna held on by electrical tape. It pinpoints your location with precision and, with equal confidence, informs you that the nearest settlement is "just 12 km away." It only lies about the distance—the direction it shows is accurate.</description>
+    <graphicData>
+      <texPath>Things/Item/GPS</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="HSK.Watcher.Content.CompProperties_CaravanSpeedBonus">
+        <speedMultiplier>4.5</speedMultiplier>
+      </li>
+    </comps>
+  </ThingDef>
 </Defs>
