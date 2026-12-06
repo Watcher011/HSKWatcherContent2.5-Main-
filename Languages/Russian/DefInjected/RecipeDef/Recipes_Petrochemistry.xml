@@ -23,9 +23,12 @@
   <MakeBallisticPlateIII.description>Керамика + кевлар. Лёгкая, злая и дорогая. Держит удар лучше, чем твоя бывшая. Выход: 1.</MakeBallisticPlateIII.description>
   <MakeBallisticPlateIII.jobString>Создаём композит.</MakeBallisticPlateIII.jobString>
 
-<MakeCompass.label>Создать компас</MakeCompass.label>
-<MakeCompass.description>Создать примитивный компас. Производит 1 шт.</MakeCompass.description>
-<MakeCompass.jobString>Изготовление примитивного компаса.</MakeCompass.jobString>
+  <MakeCompass.label>Создать компас</MakeCompass.label>
+  <MakeCompass.description>Создать примитивный компас. Производит 1 шт.</MakeCompass.description>
+  <MakeCompass.jobString>Изготовление примитивного компаса.</MakeCompass.jobString>
 
+<MakeGPS.label>Создать GPS</MakeGPS.label>
+<MakeGPS.description>Собрать GPS-модуль. Небольшая коробочка с антенной, которая всегда знает, где вы находитесь, — и никогда не спрашивает, зачем вам туда. Производит 1 шт.</MakeGPS.description>
+<MakeGPS.jobString>Колонист собирает GPS-модуль и впервые в жизни действительно заглядывает в инструкцию.</MakeGPS.jobString>
 
 </LanguageData>
