@@ -144,10 +144,11 @@
 		</stuffCategories>
 		<costStuffCount>350</costStuffCount>
 		<costList>
-			<NavalGunTurret_Crate>1</NavalGunTurret_Crate>
+			<Mechanism>5</Mechanism>
+			<Glass>15</Glass>
+			<Electronics>3</Electronics>
 		</costList>
 		<designationCategory>Security</designationCategory>
-		<specialDisplayRadius>500</specialDisplayRadius>
 		<building>
 			<ai_combatDangerous>false</ai_combatDangerous>
 			<turretGunDef>Gun_Radar</turretGunDef>

@@ -104,6 +104,13 @@
   <Gun_IlluminationTurret.description>--.</Gun_IlluminationTurret.description>
 
 
+<RadarTurretGun.label>РЛС</RadarTurretGun.label>
+  <RadarTurretGun.description>Специализированная радиолокационная вышка, не оснащённая каким-либо вооружением. Вместо этого она обеспечивает целеуказание для дружественной артиллерии, значительно повышая точность залпов по удалённым целям. Устройство требует постоянного энергоснабжения и не способно вести огонь самостоятельно. В случае повреждения может взорваться.</RadarTurretGun.description>
+  
+  <Gun_Radar.label>Антена</Gun_Radar.label>
+  <Gun_Radar.description>--.</Gun_Radar.description>
+  
+  
   <!--<Claymore.label>Направленная мина «Клеймор»</Claymore.label>-->
   <!--<Claymore.description>Направленная осколочная мина для периметральной обороны. Использует лазерный триггер для обнаружения целей. При срабатывании подрывает основной заряд пластичного взрывчатого вещества.</Claymore.description>-->
   <!--<ClaymoreNonLethal.label>Нелетальный «Клеймор»</ClaymoreNonLethal.label>-->
