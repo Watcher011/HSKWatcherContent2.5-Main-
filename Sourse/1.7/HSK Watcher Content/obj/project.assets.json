@@ -202,7 +202,7 @@
           "ref/net10.0/com.rlabrecque.steamworks.net.dll": {}
         }
       },
-      "Lib.Harmony/3.0.0-rc.10": {
+      "Lib.Harmony/3.0.0-rc.11": {
         "type": "package",
         "compile": {
           "lib/net10.0/0Harmony.dll": {
@@ -472,17 +472,17 @@
         "lib/netstandard2.0/_._"
       ]
     },
-    "Lib.Harmony/3.0.0-rc.10": {
-      "sha512": "GNTzwHz5COj9ulxTzy7ivHKJhJbmORXDhV5jBHgJA3sRhI4lSCKfc8YeDknLXehH6TFvPF5vgZDdu8yw3ZuSRw==",
+    "Lib.Harmony/3.0.0-rc.11": {
+      "sha512": "slJlq40uuJknz6aSMy64ZMlCvRpdmOKyXeEwKXrtNDhXm49tw6hGU5DnoJWF9VXPp5lGgfNw0wpQbcy2Y7X7Sw==",
       "type": "package",
-      "path": "lib.harmony/3.0.0-rc.10",
+      "path": "lib.harmony/3.0.0-rc.11",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "HarmonyLogo.png",
         "LICENSE",
         "README.md",
-        "lib.harmony.3.0.0-rc.10.nupkg.sha512",
+        "lib.harmony.3.0.0-rc.11.nupkg.sha512",
         "lib.harmony.nuspec",
         "lib/net10.0/0Harmony.dll",
         "lib/net10.0/0Harmony.pdb",
@@ -624,7 +624,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -916,7 +916,7 @@
             "version": "[2.*, )"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101\\RuntimeIdentifierGraph.json"
       }
     }
   }

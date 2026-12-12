@@ -312,4 +312,19 @@
 	  <minRefireDays>100</minRefireDays>
     <minPopulation>6</minPopulation>
   </IncidentDef>
+  
+    <IncidentDef>
+    <defName>HSK_FugitiveColonist</defName>
+    <label>fugitive among colonists</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>HSK.Watcher.Content.Incident.IncidentWorker_FugitiveColonist</workerClass>
+    <baseChance>0.5</baseChance>
+    <earliestDay>90</earliestDay>
+    <minRefireDays>460</minRefireDays>
+  </IncidentDef>
+  
+  
 </Defs>

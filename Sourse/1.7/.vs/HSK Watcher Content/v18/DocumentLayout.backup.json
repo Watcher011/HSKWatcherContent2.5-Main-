@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\hskwatchercontent2.5(main)\\sourse\\1.7\\hsk watcher content\\incident\\incidentworker_fugitivecolonist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|solutionrelative:hsk watcher content\\incident\\incidentworker_fugitivecolonist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\hskwatchercontent2.5(main)\\sourse\\1.7\\hsk watcher content\\incident\\incidentworker_raidmotive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|solutionrelative:hsk watcher content\\incident\\incidentworker_raidmotive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\hskwatchercontent2.5(main)\\sourse\\1.7\\hsk watcher content\\incident\\incidentworker_pirateultimatum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|solutionrelative:hsk watcher content\\incident\\incidentworker_pirateultimatum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -35,12 +43,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "IncidentWorker_FugitiveColonist.cs",
+              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\Incident\\IncidentWorker_FugitiveColonist.cs",
+              "RelativeDocumentMoniker": "HSK Watcher Content\\Incident\\IncidentWorker_FugitiveColonist.cs",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\Incident\\IncidentWorker_FugitiveColonist.cs*",
+              "RelativeToolTip": "HSK Watcher Content\\Incident\\IncidentWorker_FugitiveColonist.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAPMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T17:40:42.648Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IncidentWorker_RaidMotive.cs",
+              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\Incident\\IncidentWorker_RaidMotive.cs",
+              "RelativeDocumentMoniker": "HSK Watcher Content\\Incident\\IncidentWorker_RaidMotive.cs",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\Incident\\IncidentWorker_RaidMotive.cs",
+              "RelativeToolTip": "HSK Watcher Content\\Incident\\IncidentWorker_RaidMotive.cs",
+              "ViewState": "AgIAACEBAAAAAAAAAAAYwDkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T16:36:33.168Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "IncidentWorker_PirateUltimatum.cs",
               "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\Incident\\IncidentWorker_PirateUltimatum.cs",
               "RelativeDocumentMoniker": "HSK Watcher Content\\Incident\\IncidentWorker_PirateUltimatum.cs",
-              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\Incident\\IncidentWorker_PirateUltimatum.cs*",
-              "RelativeToolTip": "HSK Watcher Content\\Incident\\IncidentWorker_PirateUltimatum.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKABAAABAAAAAAAAAA==",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\Incident\\IncidentWorker_PirateUltimatum.cs",
+              "RelativeToolTip": "HSK Watcher Content\\Incident\\IncidentWorker_PirateUltimatum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-11T19:01:47.937Z",
               "EditorCaption": "",
@@ -48,7 +84,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "IncidentWorker_SpaceExercises.cs",
               "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\Incident\\IncidentWorker_SpaceExercises.cs",
               "RelativeDocumentMoniker": "HSK Watcher Content\\Incident\\IncidentWorker_SpaceExercises.cs",
@@ -61,7 +97,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "HSK Watcher Content",
               "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\HSK Watcher Content.csproj",
               "RelativeDocumentMoniker": "HSK Watcher Content\\HSK Watcher Content.csproj",
@@ -73,7 +109,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "HSK Watcher Content.csproj",
               "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\HSK Watcher Content.csproj",
               "RelativeDocumentMoniker": "HSK Watcher Content\\HSK Watcher Content.csproj",
