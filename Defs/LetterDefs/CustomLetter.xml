@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+ <LetterDef>
+    <defName>HSK_PirateUltimatum</defName>
+    <letterClass>HSK.Watcher.Content.Incident.ChoiceLetter_PirateUltimatum</letterClass>
+    <color>(0.7, 0.1, 0.1)</color>
+    <flashColor>(1, 0.2, 0.2)</flashColor>
+    <flashInterval>90</flashInterval>
+    <arriveSound>LetterArrive_BadUrgent</arriveSound>
+  </LetterDef>
+
+</Defs>

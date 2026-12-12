@@ -111,6 +111,7 @@
 	<targetTags>
 		<li>Map_PlayerHome</li>
 	</targetTags>
+	 <letterDef>NegativeEvent</letterDef>
 </IncidentDef>
 
 <IncidentDef>
@@ -124,6 +125,7 @@
 	<baseChance>0.0</baseChance>
 	<minRefireDays>9999</minRefireDays>
 	<pointsScaleable>false</pointsScaleable>
+	 <letterDef>NegativeEvent</letterDef>
 </IncidentDef>
 
 <IncidentDef>
@@ -138,6 +140,7 @@
 	<minRefireDays>7</minRefireDays>      <!-- было 3 -->
 	<pointsScaleable>false</pointsScaleable>
 	<tale>ManhunterPack</tale>
+	 <letterDef>NegativeEvent</letterDef>
 </IncidentDef>
 
 <IncidentDef>
@@ -181,11 +184,12 @@
 	</targetTags>
 	<workerClass>HSK.Watcher.Content.Incident.IncidentWorker_ArtilleryPreparation</workerClass>
 	<baseChance>0.07</baseChance>         <!-- было 0.12 -->
-	<earliestDay>90</earliestDay>         <!-- было 60 -->
+	<earliestDay>150</earliestDay>         <!-- было 60 -->
 	<minRefireDays>150</minRefireDays>    <!-- было 90 -->
-	<baseChanceWithRoyalty>1.5</baseChanceWithRoyalty>  <!-- было 2.5 -->
+	<baseChanceWithRoyalty>0.1</baseChanceWithRoyalty>  <!-- было 2.5 -->
 	<pointsScaleable>true</pointsScaleable>
 	<tale>Raid</tale>
+	 <letterDef>NegativeEvent</letterDef>
 </IncidentDef>
 
 <IncidentDef>
@@ -203,6 +207,7 @@
 		<li>ExplosiveParasite</li>
 		<li>Scaria</li>
 	</letterHyperlinkHediffDefs>
+	 <letterDef>NegativeEvent</letterDef>
 </IncidentDef>
 
     <IncidentDef>
@@ -210,21 +215,21 @@
         <label>mysterious portal</label>
         <description>A strange portal opens out of nowhere... What will happen next?</description>
         <workerClass>HSK.Watcher.Content.Incident.IncidentWorker_RickMortyPortal</workerClass>
-        <category>Misc</category>
-        <baseChance>0.25</baseChance>
-        <minRefireDays>180</minRefireDays>
+        <category>ThreatBig</category>
+        <baseChance>0.05</baseChance>
+        <minRefireDays>280</minRefireDays>
         <targetTags>
             <li>Map_PlayerHome</li>
         </targetTags>
         <letterText>A mysterious portal opens out of nowhere! A strange sound emanates from it...</letterText>
-        <letterDef>PositiveEvent</letterDef>
+         <letterDef>NegativeEvent</letterDef>
     </IncidentDef>
 	
 	<IncidentDef>
     <defName>HSK_GreatPlankBeastRaid</defName>
     <label>Raid of the Great Plank Beast</label>
     <workerClass>HSK.Watcher.Content.Incident.IncidentWorker_GreatPlankBeastRaid</workerClass>
-    <category>ThreatSmall</category>
+    <category>ThreatBig</category>
     <targetTags>
       <li>Map_PlayerHome</li>
     </targetTags>
@@ -232,6 +237,7 @@
     <minRefireDays>15</minRefireDays>
     <earliestDay>10</earliestDay>
     <pointsScaleable>true</pointsScaleable>
+	 <letterDef>NegativeEvent</letterDef>
   </IncidentDef>
 <!--<IncidentDef>
     <defName>MechPodCrashQuestIncident</defName>
@@ -276,4 +282,5 @@
     <letterText>Heaps of fresh earth have appeared in the middle of your fields. Moles are crawling out of the burrows and have started gnawing on the crops.\n\nFill the burrows in before the harvest is lost.</letterText>
     <letterDef>NegativeEvent</letterDef>
   </IncidentDef>
+  
 </Defs>

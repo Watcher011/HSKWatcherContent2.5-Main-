@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\hskwatchercontent2.5(main)\\sourse\\1.7\\hsk watcher content\\hsk watcher content.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|solutionrelative:hsk watcher content\\hsk watcher content.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|d:\\steamlibrary\\steamapps\\common\\rimworld\\mods\\hskwatchercontent2.5(main)\\sourse\\1.7\\hsk watcher content\\hsk watcher content.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{990B84E8-3326-4742-8E5B-BFAF260CFCF2}|HSK Watcher Content\\HSK Watcher Content.csproj|solutionrelative:hsk watcher content\\hsk watcher content.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HSK Watcher Content",
+              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\HSK Watcher Content.csproj",
+              "RelativeDocumentMoniker": "HSK Watcher Content\\HSK Watcher Content.csproj",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\HSK Watcher Content.csproj",
+              "RelativeToolTip": "HSK Watcher Content\\HSK Watcher Content.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-06T17:35:41.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HSK Watcher Content.csproj",
+              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\HSK Watcher Content.csproj",
+              "RelativeDocumentMoniker": "HSK Watcher Content\\HSK Watcher Content.csproj",
+              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\HSKWatcherContent2.5(Main)\\Sourse\\1.7\\HSK Watcher Content\\HSK Watcher Content.csproj",
+              "RelativeToolTip": "HSK Watcher Content\\HSK Watcher Content.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-06T17:35:33.141Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

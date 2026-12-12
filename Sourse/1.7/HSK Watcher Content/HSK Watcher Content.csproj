@@ -1,0 +1,70 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    RimWorld 1.6 (Unity, .NET Framework 4.8)  ->  net48   -> bin\1.6\
+    RimWorld 1.7 (Waylith, .NET 10)           ->  net10.0 -> bin\1.7\
+    Код один и тот же. Unity-DLL больше не подключаются: типы UnityEngine
+    приходят из RimRef (в 1.7 их обеспечивает слой совместимости Waylith).
+  -->
+
+  <PropertyGroup>
+    <TargetFrameworks>net48;net10.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>HSK Watcher Content</AssemblyName>
+    <RootNamespace>HSK.Watcher.Content</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Deterministic>true</Deterministic>
+    <DebugType>embedded</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <NoWarn>$(NoWarn);CS0649;CS0169;CS0414;CS0219</NoWarn>
+    <!-- Core_SK из 1.7 собран под .NET 10 и тянет System.Runtime 10.0 -> безвредный конфликт при сборке net48 -->
+    <MSBuildWarningsAsMessages>$(MSBuildWarningsAsMessages);MSB3277</MSBuildWarningsAsMessages>
+    <!-- Путь к игре нужен только для модов-зависимостей (CE, Core_SK) -->
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">D:\SteamLibrary\steamapps\common\RimWorld</RimWorldDir>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net48'">
+    <OutputPath>bin\1.6\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <OutputPath>bin\1.7\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="_NotCompiled\**" />
+    <Compile Remove="bin\**;obj\**" />
+  </ItemGroup>
+
+  <!-- RimWorld 1.6 -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4566" PrivateAssets="all" />
+    <PackageReference Include="Lib.Harmony" Version="2.*" ExcludeAssets="runtime" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- RimWorld 1.7 / Waylith: нужен Harmony 3 -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5014-unstable" PrivateAssets="all" />
+    <PackageReference Include="Lib.Harmony" Version="3.0.*-*" ExcludeAssets="runtime" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- Другие моды (используются в коде: CombatExtended, пространство имён SK) -->
+  <ItemGroup>
+    <Reference Include="CombatExtended" Private="False">
+      <HintPath>$(RimWorldDir)\Mods\CombatExtended\Assemblies\CombatExtended.dll</HintPath>
+    </Reference>
+    <Reference Include="CombatExtended.HSK" Private="False">
+      <HintPath>$(RimWorldDir)\Mods\CombatExtended\Assemblies\CombatExtended.HSK.dll</HintPath>
+    </Reference>
+    <Reference Include="CombatExtendedLoader" Private="False">
+      <HintPath>$(RimWorldDir)\Mods\CombatExtended\Assemblies\CombatExtendedLoader.dll</HintPath>
+    </Reference>
+    <Reference Include="Core_SK" Private="False">
+      <HintPath>$(RimWorldDir)\Mods\Core_SK\Assemblies\Core_SK.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

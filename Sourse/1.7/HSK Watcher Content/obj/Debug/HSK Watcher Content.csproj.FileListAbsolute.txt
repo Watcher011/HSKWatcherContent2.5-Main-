@@ -1,0 +1,11 @@
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\bin\1.6\HSK Watcher Content.dll
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\obj\Debug\HSK Watcher Content.csproj.AssemblyReference.cache
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\obj\Debug\HSK Watcher Content.GeneratedMSBuildEditorConfig.editorconfig
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\obj\Debug\HSK Watcher Content.csproj.CoreCompileInputs.cache
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\obj\Debug\HSK Watcher Content.sourcelink.json
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\obj\Debug\HSK Watcher Content.dll
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\bin\1.7\HSK Watcher Content.deps.json
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\bin\1.7\HSK Watcher Content.dll
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\obj\Debug\refint\HSK Watcher Content.dll
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\obj\Debug\ref\HSK Watcher Content.dll
+D:\SteamLibrary\steamapps\common\RimWorld\Mods\HSKWatcherContent2.5(Main)\Sourse\1.7\HSK Watcher Content\obj\Debug\HSK Watc.89C891BC.Up2Date

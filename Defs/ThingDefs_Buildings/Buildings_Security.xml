@@ -97,11 +97,112 @@
 	</ThingDef>-->
 
 
-	<ThingDef ParentName="TurretBase">
+	
+
+
+
+<ThingDef ParentName="TurretBase">
+		<defName>RadarTurretGun</defName>
+		<label>fire-control radar turret</label>
+		<graphicData>
+			<texPath>Things/Building/Security/FGM_Javelin_Base</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(3,3)</drawSize>
+			<shadowData>
+				<volume>(0.3, 0.6, 0.3)</volume>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/Radar_Ico</uiIconPath>
+		<statBases>
+			<MaxHitPoints>400</MaxHitPoints>
+			<Flammability>0.5</Flammability>
+			<WorkToBuild>1400</WorkToBuild>
+			<Mass>1200</Mass>
+			<Bulk>1100</Bulk>
+		</statBases>
+		<comps>
+			<li Class="SK.CompProperties_IdlePower">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>100</basePowerConsumption>
+			</li>
+			<li Class="CompProperties_Flickable"/>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_Stunnable">
+				<affectedDamageDefs>
+					<li>Stun</li>
+					<li>EMP</li>
+				</affectedDamageDefs>
+			</li>
+		</comps>
+		<placeWorkers Inherit="False">
+			<li>PlaceWorker_TurretTop</li>
+		</placeWorkers>
+		<description>A specialized radar turret that carries no weaponry. Instead, it provides target designation for friendly artillery, significantly increasing the accuracy of volleys against distant targets. It requires a constant power supply and cannot fire on its own. If damaged, it may explode.</description>
+		<size>(2,2)</size>
+		<stuffCategories>
+			<li>RuggedMetallic</li>
+		</stuffCategories>
+		<costStuffCount>350</costStuffCount>
+		<costList>
+			<NavalGunTurret_Crate>1</NavalGunTurret_Crate>
+		</costList>
+		<designationCategory>Security</designationCategory>
+		<specialDisplayRadius>500</specialDisplayRadius>
+		<building>
+			<ai_combatDangerous>false</ai_combatDangerous>
+			<turretGunDef>Gun_Radar</turretGunDef>
+			<turretTopDrawSize>2</turretTopDrawSize>
+		</building>
+		<minifiedDef>MinifiedTurretGun</minifiedDef>
+		<constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+	</ThingDef>
+
+
+	<ThingDef ParentName="BaseAutoTurretGun">
+		<defName>Gun_Radar</defName>
+		<label>fire-control radar stations</label>
+		<description>-----</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Radar_Top</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>6000</MarketValue>
+			<SightsEfficiency>1</SightsEfficiency>
+			<ShotSpread>0.13</ShotSpread>
+			<SwayFactor>2.45</SwayFactor>
+			<RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<verbClass>CombatExtended.Verb_MarkForArtillery</verbClass>
+				<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_Dummy</defaultProjectile>
+				<warmupTime>5.8</warmupTime>
+				<range>500</range>
+				<muzzleFlashScale>0</muzzleFlashScale>
+				<onlyManualCast>false</onlyManualCast>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+				<ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
+			</li>
+		</verbs>
+			<comps>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>Snapshot</aiAimMode>
+				<noSnapshot>true</noSnapshot>
+				<noSingleShot>true</noSingleShot>
+			</li>
+		</comps>
+	</ThingDef>
+
+<ThingDef ParentName="TurretBase">
 		<defName>IlluminationTurret_Turret</defName>
 		<label>IlluminationTurret</label>
 		<graphicData>
-			<!-- текстура ЗАНЯТОЙ турели (внутри есть оператор) -->
+		
 			<texPath>Things/Building/Security/AvengerTurretGun_Base</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(2,2)</drawSize>
@@ -117,8 +218,7 @@
 		<statBases>
 			<Mass>50</Mass>
 		</statBases>
-		<!-- Verb_ShootMortarCE не находится в PlaceWorker_ShowTurretRadius (NullReference),
-		     поэтому оставляем только PlaceWorker_TurretTop -->
+	
 		<placeWorkers Inherit="False">
 			<li>PlaceWorker_TurretTop</li>
 		</placeWorkers>
@@ -160,8 +260,7 @@
 		<minifiedDef>MinifiedTurretGun</minifiedDef>
 		<constructionSkillPrerequisite>10</constructionSkillPrerequisite>
 	</ThingDef>
-
-
+	
 	<ThingDef ParentName="BaseAutoTurretGun">
 		<defName>Gun_IlluminationTurret</defName>
 		<label>IlluminationTurret</label>

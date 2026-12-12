@@ -48,5 +48,23 @@
         </subSounds>
     </SoundDef>
 	
+	<SoundDef>
+    <defName>HSK_Ultimatum_Call</defName>
+    <context>Any</context>
+    <eventNames />
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>UltimatumCall</clipPath>
+          </li>
+        </grains>
+        <volumeRange>85~85</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <onCamera>true</onCamera>
+      </li>
+    </subSounds>
+  </SoundDef>
 	
 </Defs>
